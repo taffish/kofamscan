@@ -8,6 +8,12 @@ KofamScan assigns KEGG Orthology identifiers to protein sequences using KOfam pr
 
 **[Installation](#installation) · [Data and Databases](#data-and-databases) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
+## What's Included
+
+KofamScan 1.3.0 uses `exec_annotation` for KEGG Orthology assignment. Supply matching KOfam profiles and a `ko_list` file separately.
+
+The default merge removes the intermediate tables for individual KOs.
+
 ## Installation
 
 New to TAFFISH? [Install TAFFISH](https://github.com/taffish/taffish-docs/blob/main/en/quick-start.en.md#install-taffish) and prepare a supported container backend first.
