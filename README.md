@@ -2,9 +2,14 @@
 
 KofamScan assigns KEGG Orthology identifiers to protein sequences using KOfam profiles.
 
-> If you use TAFFISH in your research, please [cite the TAFFISH paper](https://doi.org/10.1093/bioinformatics/btag825).
+KofamScan is developed by the [KofamScan project](https://www.genome.jp/tools/kofamkoala/). [TAFFISH](https://taffish.com) maintains this package and its container images.
 
-**TAFFISH Tool** · `kofamscan` · `1.3.0-r1` · [Upstream](https://www.genome.jp/tools/kofamkoala/) · [TAFFISH Hub](https://taffish.github.io/en/apps/kofamscan/1.3.0-r1/)
+> If you find TAFFISH useful in your research, please [cite our paper](https://doi.org/10.1093/bioinformatics/btag825).
+
+**TAFFISH Tool** · `kofamscan` · `1.3.0-r1`
+
+📖 **Documentation** — Find installation instructions and package help on [TAFFISH Hub](https://taffish.github.io/en/apps/kofamscan/1.3.0-r1/).\
+📦 **Container images** — Available on [Docker Hub](https://hub.docker.com/r/taffish/kofamscan) and [GHCR](https://github.com/taffish/kofamscan/pkgs/container/kofamscan).
 
 **[Installation](#installation) · [Data and Databases](#data-and-databases) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
